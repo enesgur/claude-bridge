@@ -1,0 +1,18 @@
+{
+  "defaults": {
+    "model": "sonnet",
+    "mode": "read-only"
+  },
+  "projects": {
+    "backend": {
+      "path": "/absolute/path/to/your/backend-project",
+      "description": "Express/NestJS backend API",
+      "model": "sonnet"
+    },
+    "frontend": {
+      "path": "/absolute/path/to/your/frontend-project",
+      "description": "React/Next.js frontend app",
+      "model": "haiku"
+    }
+  }
+}
